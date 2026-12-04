@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "version": "1.0.0",
+  "message": "Authorized",
+  "keys": [
+    "TEST-KEY-1234",
+    "DEMO-KEY-5678"
+  ]
+}
